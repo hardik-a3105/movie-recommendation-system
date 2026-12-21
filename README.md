@@ -46,7 +46,7 @@ https://github.com/hardik-a3105/movie-recommendation-system
 
 ## Live Application
 
-Add Render deployment URL here.
+https://movie-recommendation-system-3wh1.onrender.com/
 
 ## Conclusion
 
